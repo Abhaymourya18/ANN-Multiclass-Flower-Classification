@@ -1,0 +1,9 @@
+MULTICLASS FLOWER CLASSIFICATION RESULTS
+=============================================
+Test Loss: 0.2326
+Test Accuracy: 93.33%
+
+Confusion Matrix:
+[[10  0  0]
+ [ 0  9  1]
+ [ 0  1  9]]
